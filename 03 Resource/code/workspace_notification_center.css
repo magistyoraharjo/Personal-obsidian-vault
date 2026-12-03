@@ -1,0 +1,54 @@
+.timboel-notification-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+.timboel-notification-title {
+  flex: 1;
+  margin: 0;
+}
+
+.timboel-notification-count {
+  font-weight: 700;
+}
+
+.timboel-notification-status {
+  padding: 12px;
+  color: var(--text-muted);
+}
+
+.timboel-notification-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.timboel-notification-content {
+  flex: 1;
+}
+
+.timboel-notification-content h3 {
+  margin: 0;
+}
+
+.timboel-notification-meta {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.timboel-notification-description {
+  margin-top: 4px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+  .timboel-notification-header,
+  .timboel-notification-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
