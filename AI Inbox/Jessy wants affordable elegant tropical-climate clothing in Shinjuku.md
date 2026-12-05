@@ -1,0 +1,3 @@
+# [[Jessy]] wants affordable elegant tropical-climate clothing in Shinjuku
+
+For the November 2026 Japan trip, Jessy wants women's clothing for upscale social events, business receptions, exhibition openings, and fine dining. The preferred aesthetic is understated elegance with subtle individuality. The target is ¥3,000–5,000 per garment, prioritizing curated secondhand clothing, discounted designer clothing, affordable Japanese brands, and fabrics suitable for Indonesia's tropical climate. Magis is concerned that late-November Japanese shops may carry mostly winter clothing, so spring/summer and off-season stock should be requested explicitly.

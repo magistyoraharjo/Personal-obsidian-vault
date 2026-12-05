@@ -1,0 +1,4 @@
+- [x] the doc to customer nyana request, less complex numbers
+- [ ] intrusive notification system for submitted doctype to ensure that the system runs timely
+- [x] fix fulfilment plan tab to Use native links
+- [ ] add pruchase approval workflow to the live kirun. see examples in staging. dont forget to put the workflow state in list view

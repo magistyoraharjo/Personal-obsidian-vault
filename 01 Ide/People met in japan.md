@@ -1,0 +1,1 @@
+- seita, from the (himono shop in ito)[https://maps.app.goo.gl/7UuRMKMMtKGmqrUB7] he used to work is k's hotel, mom is from ito probably have the shop. Now works in brewery and shop. Try sending him some alcohol from indonesia ![[IMG_20261126_092706477_HDR.jpg]]

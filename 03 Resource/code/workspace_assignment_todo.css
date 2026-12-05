@@ -1,0 +1,46 @@
+.assignment-todo {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.assignment-todo-header,
+.assignment-todo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.assignment-todo-header h3,
+.assignment-todo-content {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.assignment-todo-title {
+  font-weight: 600;
+}
+
+.assignment-todo-description {
+  display: -webkit-box;
+  margin-top: 4px;
+  overflow: hidden;
+  color: var(--text-muted);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.assignment-todo-status {
+  padding: 12px;
+  color: var(--text-muted);
+}
+
+.assignment-todo-row {
+  border-top: 1px solid var(--border-color);
+}
+
+.assignment-todo-row .btn {
+  flex-shrink: 0;
+  margin-left: auto;
+}

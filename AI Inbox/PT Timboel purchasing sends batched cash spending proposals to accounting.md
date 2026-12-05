@@ -1,0 +1,3 @@
+# PT Timboel purchasing sends batched cash spending proposals to accounting
+
+PT Timboel Purchasing currently sends Accounting a batched `Pengajuan Dana Belanja Cash` before purchases may proceed. Each line records the item or expense, quantity, estimated unit and total cost, proposed supplier, purpose or Sales Order context, optional Material Request reference or `Umum - Tanpa Matreq`, and approval status. One batch may mix production materials, general supplies, repairs, and freight from several suppliers. The supplied 21 November 2026 example totals Rp20,729,000 across ten lines, and includes a phone repair payable only after completion.

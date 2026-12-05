@@ -1,0 +1,1 @@
+Like the creator of that basketball tree, she makes the public installation and then sells a set of acompanying works that funds the next installation. In kusama yaoi case that is the souvenir and stuff

@@ -7,9 +7,10 @@ Trip field guide. **19 November to 2 December 2026.** Public transport only.
 - Magis's visa and passport are ready. [[Magis Japan visa and passport are ready]]
 - Food: Magis has mild lactose intolerance and prefers shellfish over finfish. [[Jessy]] loves dairy and tolerates raw fish. [[Japan honeymoon food preferences for Magis and Jessy]] [[Magis prefers shellfish over finfish]]
 - Food budget: spend more on lunch; keep dinner inexpensive. [[Japan honeymoon food budget prioritizes lunch]]
-- Food planning: recommend dishes, not venues. Assign each exact dish to one place only. Sumaruya remains the fixed Day 2 exception. [[Japan honeymoon food planning should focus on dishes]] [[Japan honeymoon food list assigns each dish once]]
+- Food planning: recommend dishes, not venues. Assign each exact dish to one place only. The former Sumaruya exception was replaced when Day 2 changed to Shizuoka City. [[Japan honeymoon food planning should focus on dishes]] [[Japan honeymoon food list assigns each dish once]] [[Japan honeymoon 20 November changed to Shizuoka City]]
 - Sightseeing: prioritize sculpture, installation, light, sound, immersive, and outdoor art. Painting-focused museums are low priority for Magis. [[Japan honeymoon art preference prioritizes sculpture and installation]] [[Magis does not prioritize painting-focused museums]]
 - Shopping: Magis prioritizes recent secondhand anime goods. Jessy prioritizes cheap secondhand clothing deals and needs an early shopping stop because she plans to bring about three clothing sets. They also enjoy walking between many small secondhand shops, based on their Riau and Cihapit experience in Bandung. [[Japan honeymoon prioritizes recent secondhand anime goods]] [[Jessy prioritizes cheap secondhand clothing deals in Japan]] [[Jessy plans to bring three clothing sets and shop early in Japan]] [[Magis and Jessy enjoy browsing clusters of small secondhand shops]]
+- Guided experiences: prefer local, volunteer, or direct operators over Airbnb Experiences and large tour platforms. English support needed. Magis cannot read Japanese. [[Japan travel experiences should be local affordable and English-accessible]] [[Magis cannot read Japanese]]
 - Carry passports. K's House need ID.
 - Each person: one checked bag, maximum 23 kg and 158 cm total dimensions.
 - Leave Indonesia with one shared large suitcase. Buy second suitcase in Japan.
@@ -57,34 +58,26 @@ Each exact dish appears once. These are targets, not required meals. Choose rest
 - [ ] Gyu-nabe: Yokohama-style beef hotpot. Better as the higher-budget lunch.
 - [ ] Napolitan: ketchup spaghetti created in Yokohama. May contain butter or cheese.
 
-### Yaizu
-
-- [ ] Minami-maguro or today's local-fish bowl: optional Sumaruya lunch.
-- [ ] Katsuo tataki: seared bonito with a raw center.
-- [ ] Grilled hamaguri or oysters: Magis's priority at Sumaruya.
-- [ ] Sakura ebi kakiage: share one portion.
-- [ ] Nama shirasu: raw baby sardines, only when fresh and available.
-
 ### Shizuoka City
 
-- [ ] Shizuoka oden: include black hanpen, daikon, egg, konnyaku, and beef tendon. Cheap dinner.
+- [x] Sakura ebi kakiage: share one portion.
+- [x] Shizuoka oden: include black hanpen, daikon, egg, konnyaku, and beef tendon. Cheap dinner.
 
 ### Senzu And Kawanehon
 
-- [ ] Nagashima Dam curry: main late lunch after returning from Okuoikojo.
-- [ ] Kawane tea soft serve: mainly for Jessy; contains dairy.
-- [ ] Pork skewer: optional cheap snack.
+- [x] [Nagashima Dam curry](https://uemaru.com/pg595.html): main late lunch after returning from Okuoikojo; includes a jumbo fried shrimp.
+- [x] [Kawane tea soft serve](https://okuooi.gr.jp/eat/details.php?id=48): mainly for Jessy; contains dairy. Buy only if Kawane Bussan is open.
 
 ### Atami
 
-- [ ] Aji himono: grilled dried horse mackerel, useful for breakfast.
+- [x] Aji himono: grilled dried horse mackerel, useful for breakfast.
 - [ ] Onsen manju: steamed bun with sweet bean filling.
-- [ ] Atami pudding: dairy dessert mainly for Jessy.
+- [x] Atami pudding: dairy dessert mainly for Jessy.
 
 ### Ito And Izu
 
-- [ ] Uzuwa-meshi: seasoned raw bullet tuna over rice, then finished with fish broth.
-- [ ] Kinmedai nitsuke: simmered golden-eye snapper.
+- [x] Uzuwa-meshi: seasoned raw bullet tuna over rice, then finished with fish broth.
+- [x] Kinmedai nitsuke: simmered golden-eye snapper.
 - [ ] Wasabi don: rice with fresh grated Izu wasabi. Cheap meal.
 
 ### Kawagoe
@@ -114,6 +107,19 @@ Each exact dish appears once. These are targets, not required meals. Choose rest
 - [ ] Century-egg and pork congee: cheap, filling breakfast dish.
 - [ ] Bo lo yau: pineapple bun with butter, mainly for Jessy; contains dairy.
 
+## English Guide Research
+
+Useful local and volunteer options found during planning:
+
+- [Ito SGG](https://itosgg.org/%e9%80%9a%e8%a8%b3%e3%82%ac%e3%82%a4%e3%83%89) provides English volunteer guides for central Ito, Mt. Omuro, Jogasaki Coast, and Tokaikan. Service is free, but guests pay guide expenses, estimated around ¥2,000 for one guide serving one to four [[People|people]]. Normal requests are due two weeks ahead.
+- [Sankeien Garden](https://www.sankeien.or.jp/price-service/) has a daily 13:30 English volunteer walk of about 60 minutes. Guide is free; normal garden admission applies. No reservation is required.
+- [Tokyo SGG](https://tokyosgg.jp/sp/ueno.html) offers free English walks. Its [current schedule](https://tokyosgg.jp/cgi-bin/sgg_shift.cgi?page=schedule) lists Ueno Park on 29 November at 10:30 and 13:30. Tours last about 90 minutes and may be capacity-limited or cancelled without notice.
+- GO TOKYO has request-based English volunteer routes for [Harajuku](https://www.gotokyo.org/en/guide-services/exploring-harajuku/index.html) and [Ikebukuro](https://www.gotokyo.org/en/guide-services/ikebukuro-town-walk-and-temples/index.html). Guide labor is free, but participants cover route expenses for themselves and two volunteers. Both take about three hours and conflict with the prioritized 28 November galleries.
+- Atami's best language-light low-cost options were [Hana no Mai](https://www.ataminews.gr.jp/spot/186), a geigi performance requiring little conversation, and [Atami Aizome](https://atamiaizome.jimdofree.com/), a visual indigo-dyeing workshop whose English support is not confirmed. Neither is part of the current itinerary.
+- The English [Atami culinary walking tour](https://exploreshizuoka.jp/activities/places/explore-atamis-culinary-culture-walking-tour/) runs Tuesday morning and conflicts with the 24 November move to Ito.
+
+These are researched possibilities, not bookings, unless a daily itinerary says otherwise.
+
 ## Trip By Day
 
 ### Thu, 19 Nov: Fly, Haneda, Yokohama ([forecast](https://www.google.com/search?q=Yokohama+weather+19+November+2026))
@@ -124,52 +130,52 @@ Each exact dish appears once. These are targets, not required meals. Choose rest
 - Hotel arrival target: 23:05-23:35.
 - If final train looks unsafe: take taxi.
 
-### Fri, 20 Nov: Yokohama -> Yaizu ([forecast](https://www.google.com/search?q=Yaizu+weather+20+November+2026))
+### Fri, 20 Nov: Yokohama -> Shizuoka City -> Yaizu ([forecast](https://www.google.com/search?q=Shizuoka+weather+20+November+2026))
 
 - Eat a light, dairy-free breakfast in Yokohama. Check out around 09:00.
-- Best art option: **10:00-10:45**, [Yuko Mohri, *Recompose*](https://yokohama.art.museum/eng/exhibition/202607_mohriyuko/), Yokohama Museum of Art Gallery 9. Free installation using water, everyday objects, decaying fruit, light, sound, and scent. Open until 20:00 that day, but visit at opening to protect Yaizu lunch. Skip if luggage or travel timing becomes awkward.
-- Travel to Yaizu. Leave luggage at Select Inn Yaizu Ekimae before check-in if allowed; otherwise use a station locker.
-- Main meal: lunch at [Sumaruya, Yaizu Fish Center](https://www.sakana-center.com/shop/4761/). It serves seafood bowls, sashimi, and grilled shellfish. Last order 16:30; cash only. [[Japan honeymoon Day 2 lunch is Sumaruya]]
-- Magis: prioritize grilled hamaguri clams or grilled oysters; add a seafood or tuna bowl only if wanted.
-- Jessy: Gofuku seafood bowl, finished with sea-bream broth as ochazuke.
-- Find sakura ebi kakiage inside the center to share; Nagisa lists it separately for ¥1,000.
-- Expected lunch total: about ¥5,000-7,000 for two.
-- Return to Yaizu and check in.
-- Planned early clothing stop: visit [OFF HOUSE Fujieda](https://www.hardoff.co.jp/shop/detail/?p=203163) after lunch and check-in. Fujieda is one JR stop from Yaizu. The store carries women's and men's clothing from non-brand through premium brands; current hours are 10:00-20:00. Recheck hours and local station access. [[Japan honeymoon secondhand shopping stops confirmed]]
-- Do not rely on finding every needed size or layer secondhand. Buy missing essentials from a regular retailer that day rather than waiting until Seya on 27 November.
-- Visit Shizuoka City only if energy remains after clothing shopping. Suruga-ya Main Store is optional.
+- Best art option: **10:00-10:45**, [Yuko Mohri, *Recompose*](https://yokohama.art.museum/eng/exhibition/202607_mohriyuko/), Yokohama Museum of Art Gallery 9. Free installation using water, everyday objects, decaying fruit, light, sound, and scent. Skip if luggage or travel timing becomes awkward.
+- Travel to Shizuoka City and store the bags at Shizuoka Station. [[Japan honeymoon 20 November changed to Shizuoka City]]
+- Spend the day in central Shizuoka. Suruga-ya Main Store is optional.
+- Try sakura ebi kakiage during the day.
 - Optional cheap dinner: [Aoba Oden Street or Aoba Yokocho](https://www.visit-shizuoka.com/en/food/detail_463.html). Share black hanpen, daikon, egg, konnyaku, and beef tendon. Target ¥1,000-1,500 each.
-- Return to Yaizu early. The 21 Nov departure starts at 06:47.
+- Collect the bags from Shizuoka Station, travel to Yaizu, and check in at Select Inn Yaizu Ekimae.
+- Before reaching the hotel, buy water, a dairy-free portable breakfast, and one substantial packed meal per person for 21 November. Do not rely on hotel breakfast or finding food near Okuoikojo.
+- Reach Yaizu early enough to rest. The 21 Nov departure starts at 06:47.
 
 ### Sat, 21 Nov: Okuoikojo ([forecast](https://www.google.com/search?q=Okuoikojo+weather+21+November+2026))
 
 Booked Course 2 nature game. 2 travelers. Total ¥13,600. [[Abt shizuoka trip booking.pdf|Booking voucher]]
+
+**Ticket scope:** The booked trip starts and ends at Senzu Station. It covers the 10:05 Senzu departure, nature game, and 13:09 return from Okuoikojo, arriving Senzu at 14:20. Travel between Yaizu and Senzu is separate. Japanese text cannot be relied on; keep this English schedule and ticket screenshots available. [[Japan honeymoon Okuoikojo nature game trip booked for 21 November 2026]] [[Magis cannot read Japanese]]
 
 | Time | Move |
 | --- | --- |
 | 06:47-07:06 | JR Yaizu -> Kanaya |
 | 07:24-07:56 | Oigawa Railway Kanaya -> Ieyama |
 | 08:15-09:00 | Municipal bus Ieyama -> Senzu |
+| 09:00-09:45 | Eat breakfast if not already eaten; toilet and departure buffer |
 | 10:05-11:12 | Abt Line Senzu -> Okuoikojo |
 | 11:20-11:50 | Guided nature game |
-| 11:50-13:09 | Viewpoint and station area |
+| 11:50-13:09 | Eat packed meal; viewpoint and station area |
 | 13:09-14:20 | Abt Line Okuoikojo -> Senzu |
-| 14:20-17:35 | Senzu food and station area |
+| 14:20-15:30 | Late lunch at cafe Uemaru |
+| 15:30-17:35 | Senzu station area and optional Kawane tea soft serve |
 | 17:45-18:30 | Municipal bus Senzu -> Ieyama |
 | 18:48-19:24 | Oigawa Railway Ieyama -> Kanaya |
 | After 19:24 | JR Kanaya -> Yaizu |
 
 Senzu food recommendations:
 
-- Nagashima Dam curry. Eat before 16:00 last-order risk.
-- Kawane tea soft serve for Jessy.
-- Pork skewer. Check availability first.
+- Go directly to [cafe Uemaru](https://uemaru.com/) after the 14:20 arrival. It is 20 seconds from Senzu Station and currently lists 11:00-16:30 hours, with last order at 16:00 and Wednesday closure.
+- Order Nagashima Dam curry as the late main lunch. The official menu currently lists it with a jumbo fried shrimp and handmade side dishes.
+- Kawane Bussan's [Kawane tea soft serve](https://okuooi.gr.jp/eat/details.php?id=48) is optional for Jessy if the shop is open. Its current official listing gives no hours, so do not depend on it.
 
 Need:
 
 - Reach Senzu Station by 09:55, 10 minutes before departure.
 - Open the E-ticket from the voucher's final-page link. Printed voucher also accepted.
 - Carry cash. Municipal bus takes cash.
+- Carry the packed meal throughout the Okuoikojo trip. Food at Senzu is too late to replace it.
 - Save ticket screenshots. Weak mobile signal near Okuoikojo.
 - Check railway, bus, and food status night before.
 - Missing the reserved train invalidates the ticket without refund. Do not miss the 17:45 bus back from Senzu.
@@ -218,6 +224,7 @@ Need:
 
 Recommended main stop: **Jogasaki Coast**.
 
+- An English volunteer guide was requested from [Ito SGG](https://itosgg.org/%e9%80%9a%e8%a8%b3%e3%82%ac%e3%82%a4%e3%83%89) for 10:00-14:00. The request was sent after its normal two-week deadline and remains unconfirmed. If accepted, follow the guide's meeting instructions. [[Japan honeymoon Ito SGG guide request sent for 25 November 2026]]
 - Add Mt. Omuro if missed on 24 Nov.
 - Relaxed backup: Ito town, Orange Beach, local onsen.
 - Do not overpack day. Public transport slower on Izu coast.
@@ -258,29 +265,46 @@ Most unlinked Tokyo exhibition details below were transcribed from a social medi
 - **Around 16:30 onward:** Ikebukuro anime shopping. Prioritize K-BOOKS, Lashinbang, and Suruga-ya for secondhand badges, acrylics, plush, figures, model kits, and mixed character goods.
 - If luggage delays the day, protect *At Random* and *Unity*, then move directly to Ikebukuro.
 
-### Sun, 29 Nov: Ginza -> Ameyoko And Akihabara -> Hibiya ([forecast](https://www.google.com/search?q=Tokyo+weather+29+November+2026))
+### Sun, 29 Nov: Odaiba Art -> Hibiya Art Park ([forecast](https://www.google.com/search?q=Tokyo+weather+29+November+2026))
 
-- **11:00:** *When Is It Now*, Shiseido Gallery, Ginza. Sunday closing time listed as 18:00.
-- Continue to Ann Veronica Janssens at Ginza Maison Hermes Le Forum.
-- Finish the Ginza cluster around 13:00. Keep each gallery brief.
-- Eat and browse Ameyoko, then continue to Akihabara.
-- **Afternoon:** Akihabara secondhand shopping. Prioritize Suruga-ya, AmiAmi preowned floors, Lashinbang, and Jungle. Skip new-only and vintage-heavy shops.
-- **Around 18:30:** Hibiya Art Park 2026, *Timeless Phenomena: Something Certainly*. Final day; listed until 21:00.
-- PARCEL in Bakurocho is an optional short detour only if Sunday opening is confirmed. Skip the Sumida exhibition; it would turn the day into an all-day gallery route.
+Art-only day. Clothing shopping, Ginza, Ameyoko, Akihabara, and PARCEL are skipped. [[Japan honeymoon 29 November 2026 is an art-only day]]
 
-### Mon, 30 Nov: Koenji -> Odaiba Evening Art ([forecast](https://www.google.com/search?q=Tokyo+weather+30+November+2026))
+**Name correction:** [ARTE TOKYO](https://artetokyo.jp/en/) is the larger citywide festival. [TOKYO ATLAS International Art Exhibition](https://tokyoatlas.jp/en/) is the Odaiba waterfront exhibition within it. They are not two separate Odaiba exhibitions.
 
-- **Late morning through mid-afternoon:** Koenji small-shop crawl around Koenji PAL, Look Street, and the station's north side. Compare bargain and sale racks; skip premium curated shops. [[Japan honeymoon secondhand shopping stops confirmed]]
-- **Around 16:30 onward:** ARTE TOKYO around Odaiba Seaside Park and Symbol Promenade Park. Prioritize nighttime installations; listed hours vary by artwork, up to 21:30.
-- Paid immersive alternative: reserve [teamLab Planets](https://www.teamlab.art/e/planets/) in Toyosu, then see only a small nearby ARTE TOKYO cluster. Do not attempt a full teamLab visit and every Odaiba installation in one evening.
-- TOKYO ATLAS is listed as closed on Mondays. Save it for 1 Dec.
-- Keep ARTE TOKYO to one evening cluster rather than attempting every work.
+1. **Around 11:15: Sugamo -> Telecom Center.** Take the JR Yamanote Line to Shimbashi, then the Yurikamome to Telecom Center. Allow about 55-65 minutes including the transfer. [Open the transit leg](https://www.google.com/maps/dir/?api=1&origin=Sugamo+Station&destination=Telecom+Center+Building&travelmode=transit).
+2. **12:15-12:55: [Telecom Center Building](https://maps.app.goo.gl/Em5dRwnbcn5pyMhb7).** See Yayoi Kusama's giant balloon installations *Yayoi-chan* and *A Bouquet of Love I Saw in the Universe*. Free.
+3. **13:00-13:40: [Aomi Minami Port Park](https://maps.app.goo.gl/rzag4E5Pu4B5dKB39).** Walk about four minutes. Prioritize outdoor installations by Goat's Eyes, Haroon Mirza, Yuji Takeoka, and Abraham Poincheval. Skip the underground parking venue unless a timed reservation has already been secured.
+4. **13:50-14:20: [Tokyo International Cruise Terminal](https://maps.app.goo.gl/zpP8Redmqh8vnb7b9).** Optional ATLAS stop; Poincheval's video is scheduled to screen today. Then take the Yurikamome one stop west to Daiba. Skip this stop first if running late.
+5. **14:35-15:20: [Daiba Park / No. 3 Battery](https://maps.app.goo.gl/uQZZcXie9QwRGJ1K7).** Prioritize Yayoi Kusama's *Narcissus Garden* and the outdoor works by Zhao Yao and Mizuki Rui. Stairs required.
+6. **15:20-16:00: [Odaiba Marine Park](https://maps.app.goo.gl/97Aae8gQeMs7xeURA).** Walk back over the connecting causeway. Finish with Ishige Kenta's outdoor sound installation and Ikemura Leiko's *Moonrabbit Landing*. [Open the walking leg](https://www.google.com/maps/dir/?api=1&origin=Daiba+Park,+Tokyo&destination=Odaiba+Marine+Park,+Tokyo&travelmode=walking).
+7. **Around 16:00-17:10: Odaiba -> Hibiya.** Use Odaiba-kaihinkoen Station for the Yurikamome to Shimbashi, then walk or take one subway stop to Hibiya. [Open the transit leg](https://www.google.com/maps/dir/?api=1&origin=Odaiba+Marine+Park&destination=Hibiya+Park&travelmode=transit).
+8. **17:10-18:30 or later: [Hibiya Art Park 2026](https://www.google.com/maps/search/?api=1&query=Hibiya+Park).** The official title is *Timeless Phenomena: Things that certainly seem to exist*. This free outdoor installation exhibition ends today and remains open until 21:00. Darkness improves the works using trees, glass, vegetation, streetlights, flowers, and park lighting. Use the [official installation map](https://www.tokyo-park.or.jp/special/flowerandlight/hibiya2026autumn/assets/images/jp/map/img_map@pc.webp).
+
+TOKYO ATLAS is free and open 10:00-17:00 today, with last entry at 16:30. Hibiya Art Park is free, ungated, and open until 21:00. This order protects the early ATLAS closing and saves the illuminated park for after dark.
+
+### Mon, 30 Nov: Shinjuku Shopping ([forecast](https://www.google.com/search?q=Tokyo+weather+30+November+2026))
+
+- **Primary plan: 11:00-15:12 Shinjuku clothing route.** Target elegant clothing for events and Indonesia's tropical climate at ¥3,000-5,000 per garment, but do not assume current stock. The route deliberately starts with the strongest likely budget match rather than minimizing every metre of walking. [[Jessy wants affordable elegant tropical-climate clothing in Shinjuku]] [[Japan honeymoon Shinjuku shopping replaces Koenji on 30 November 2026]]
+  1. **11:00-11:40:** [LOCUST+ Shinjuku Marui Honkan, 7F](https://www.google.com/maps/search/?api=1&query=LOCUST%2B+Shinjuku+Marui+Honkan), 3-30-13 Shinjuku. Open 11:00-20:00. Check this first because its discounted unsold and overstock branded clothing gives the best chance of a polished piece within budget; discounts are advertised up to 90% off.
+  2. **11:48-12:18:** [RAGTAG Shinjuku Marui Annex, 2F](https://www.google.com/maps/search/?api=1&query=RAGTAG+Shinjuku+Marui+Annex), 3-1-26 Shinjuku. Walk about 250 m or 8 minutes. Weekdays 11:00-20:00. Curated secondhand; prices vary.
+  3. **12:28-13:03:** [RAGTAG Shinjuku, T&T Building 4F](https://www.google.com/maps/search/?api=1&query=RAGTAG+Shinjuku+T%26T+Building), 3-32-10 Shinjuku. Walk about 450 m or 10 minutes. Open 11:00-20:00. Search target contemporary brands, but designer resale can exceed budget.
+  4. **13:08-13:58:** [2nd STREET Shinjuku No. 2](https://www.google.com/maps/search/?api=1&query=Second+Street+Shinjuku+No.+2), 3-33-10 Shinjuku. Walk about 100 m or 5 minutes. Open 11:00-21:00; B2-3F. Use the longest search time here because stock is broad and mixed.
+  5. **14:07-14:32:** [Lumine Est Shinjuku](https://www.google.com/maps/search/?api=1&query=Lumine+EST+Shinjuku+3-38-1), 3-38-1 Shinjuku. Walk about 450 m or 9 minutes. Weekday hours 11:00-21:00. Check VIS on 3F first, then ROPÉ PICNIC on 4F; SLOBE IÉNA on B2 is mainly sale-only at this budget.
+  6. **14:41-14:56:** [Lumine Shinjuku 2](https://www.google.com/maps/search/?api=1&query=Lumine+2+Shinjuku+3-38-2), 3-38-2 Shinjuku. Walk about 350 m or 9 minutes without entering JR ticket gates. Open 11:00-21:00. Mila Owen, NOBLE, FRAY I.D, and CLANE are together on 2F. Optional quick sale-rack check; most full-price garments exceed budget.
+  7. **15:02-15:12:** [Lumine Shinjuku 1](https://www.google.com/maps/search/?api=1&query=Lumine+1+Shinjuku+Nishi-Shinjuku+1-1-5), 1-1-5 Nishishinjuku. Walk about 200 m or 6 minutes. Open 11:00-21:00. IÉNA is on 3F. Lowest-priority, sale-only budget chance; skip first if late.
+- [Open the complete Shinjuku walking route in Google Maps](https://www.google.com/maps/dir/?api=1&origin=LOCUST%2B%20Shinjuku%20Marui%20Honkan&destination=Lumine%201%20Shinjuku&waypoints=RAGTAG%20Shinjuku%20Marui%20Annex%7CRAGTAG%20Shinjuku%20T%26T%20Building%7C2nd%20STREET%20Shinjuku%20No.2%7CLumine%20Est%20Shinjuku%7CLumine%202%20Shinjuku&travelmode=walking). Total walking is about 1.8 km: roughly 30-35 minutes outdoors or 45-55 minutes including crossings, station circulation, elevators, and orientation. Shopping plus transitions takes about 4 hours 12 minutes, excluding lunch.
+- At every stop, prioritize lightweight cotton, linen, rayon/viscose, cupro, and breathable unlined pieces. Check sheerness, lining, care labels, and sleeve weight. Avoid making wool, heavy polyester, or lined jackets the default for Indonesia.
+- Late-November displays will skew toward winter. LOCUST+ remains first because its business includes past-season surplus; 2nd STREET and RAGTAG may also retain all-season used stock. Lumine's full-price shops are most likely to be winter-heavy. Ask staff: **「インドネシアで着られる、薄手で裏地のない春夏向けの、きれいめなレディース服を探しています。予算は税込三千円から五千円です。季節外の商品もありますか？」** This asks for polished spring/summer women's clothing suitable for Indonesia, lightweight and unlined, including off-season stock, at ¥3,000-5,000 including tax.
+- For a three-hour version, keep LOCUST+, both RAGTAG stores, and 2nd STREET. At Lumine Est, check only VIS. Skip Lumine 2 and Lumine 1. Recheck same-day holiday or temporary hours before departure.
+- **Fallback if the plan changes:** Koenji small-shop crawl around Koenji PAL, Look Street, and the station's north side. Compare bargain and sale racks; skip premium curated shops. [[Japan honeymoon secondhand shopping stops confirmed]]
+- The former Odaiba art plan moved to Sunday, 29 November. No repeat visit is needed.
+- TOKYO ATLAS is closed on Mondays and is now scheduled for Sunday, 29 November.
 
 ### Tue, 1 Dec: Tokyo -> Narita ([forecast](https://www.google.com/search?q=Tokyo+weather+1+December+2026))
 
 - Check out and secure luggage at the Sugamo Airbnb or station before sightseeing.
-- **10:00-12:30:** TOKYO ATLAS. Use only its Daiba/Aomi cluster; do not attempt distant Tennozu works on flight day.
-- Leave the exhibition area by 12:30. Return to Sugamo by about 14:00-14:30 for food and luggage.
+- The former TOKYO ATLAS plan moved to Sunday, 29 November. Keep the morning light before the flight-day luggage and airport schedule.
+- Stay near Sugamo or choose only a short morning activity. Return for food and luggage by about 14:00-14:30.
 - Flight: CX501, Narita T2, 21:30.
 - Airport target: 18:30.
 - Recommended route: Sugamo -> Nippori by JR Yamanote, then Keisei Skyliner -> Narita T2.

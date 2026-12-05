@@ -18,7 +18,7 @@
 - Invitations for Resepsi Relasi had not yet been sent when last recorded. [[Magis and Jessy Resepsi Relasi invitations pending]]
 
 ## Connections
-- [[Wiki/Magis and Jessy Wedding]]
+- [[Magis and Jessy Wedding]]
 - [[Wiki/People/Ibu (Magis's mother)|Ibu (Magis's mother)]]
 - [[Wiki/People/Pak Timboel|Pak Timboel]]
 

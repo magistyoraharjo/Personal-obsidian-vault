@@ -2,6 +2,12 @@
 
 PT Timboel plans customer-order fulfillment inside each Sales Order. Sales Order stays demand master. Native ERPNext records stay truth. Fulfillment tab only reads state and starts actions. No separate Fulfillment Plan DocType. [[PT Timboel Sales Order is the customer demand master]] [[PT Timboel fulfillment uses native ERPNext records]]
 
+## Current State
+
+The existing Fulfillment tab has known stock-reservation display problems, and its reserve/unreserve actions are disabled. The current decision is nevertheless to keep the dashboard display as it is. Action buttons will reuse ERPNext's native Sales Order reservation and Material Request actions instead of opening custom dashboard modals or blank forms. Native documents, not the dashboard, remain authoritative. [[Catatan sofi problem]] [[PT Timboel fulfillment dashboard reuses native Sales Order actions]]
+
+One apparent dashboard quantity error was traced to source stock data instead: Item `C-4850F248-BST` has one real piece in Toko Tanli, but ERPNext also records one incoming piece in Produksi Tirto. The dashboard therefore correctly reports two available pieces until the erroneous Produksi Tirto source transaction is resolved. [[PT Timboel C-4850F248-BST duplicate stock is in Produksi Tirto]]
+
 ## Core Model
 
 Two questions. Keep separate:
@@ -113,22 +119,28 @@ Use Sales Order Item row ID. Item code alone unsafe. Separate Draft and Submitte
 
 Production Plan must source submitted Manufacture Material Requests. Never Sales Orders directly. This avoids duplicate demand. [[PT Timboel manufacturing planning starts from Material Requests]] [[PT Timboel Production Plans source Manufacture Material Requests only]]
 
+The first planned use of the action-assignment system is the handoff from Manufacture Material Request to Production planning. Each submitted Manufacture Material Request should create its own Production planning assignment. Production may combine several assigned requests into one Production Plan, and Round Robin may send related requests from one Sales Order to different planners. This simpler per-request model supersedes the earlier idea of waiting until every required request for a Sales Order was submitted. [[Production should plan completed Sales Order manufacturing requests]] [[Each submitted Manufacture Material Request gets a Production planning assignment]]
+
 One Production Plan may batch several Sales Orders. Work Orders must stay customer-specific. PT Timboel identifies work in progress by customer. [[PT Timboel Work Orders retain customer identity]] [[PT Timboel production starts with a Work Order]]
+
+Production planning should batch Manufacture demand by the same or similar items rather than by Sales Order. Manufacture Material Requests from one Sales Order do not necessarily need one planner, while compatible demand across different Sales Orders may belong in one Production Plan. The exact definition of item similarity still needs design. [[Production Plans should batch same or similar items]]
+
+PT Timboel may intentionally manufacture more than a Sales Order requires so the excess becomes general stock. For example, an order for two statues may create linked Manufacture demand for two and separate unlinked buffer demand for one additional statue. To preserve accurate fulfillment and customer-specific work, these demands should remain distinct even if all three statues are batched into one Production Plan. [[PT Timboel wants extra manufactured stock beyond Sales Order demand]]
 
 Sales Order Item identity must survive Material Request, Production Plan, and Work Order mapping. ERPNext v15 may need custom fields and server validation.
 
-## Implementation
+## Implementation Direction
 
-Current design uses:
+Keep the existing dashboard display. Replace its custom creation actions with ERPNext's native Sales Order actions:
 
-- Sales Order HTML field `custom_fulfillment_html`;
-- Sales Order Client Script;
-- native Stock Reservation Entries;
-- native Material Requests;
-- reservation-moving automation;
-- server validation for quantity and workflow safety.
+- reservation action -> native reservation dialog and Sales Order reservation method;
+- supply or transfer action -> native Sales Order-to-Material Request mapping, with request type set by the dashboard button.
 
-Client UI helps planning. Server must prevent overplanning and race conditions. Do not auto-submit Purchase or Manufacture documents. Keep native permissions. Test on staging. [[PT Timboel Sales Order Fulfillment tab is the next ERPNext build]]
+Do not create records through custom dashboard modals or blank forms. Native Sales Order actions preserve item mapping, remaining quantities, validation, permissions, and document links. The dashboard remains a status and navigation interface. [[PT Timboel fulfillment uses native ERPNext records]] [[PT Timboel fulfillment dashboard reuses native Sales Order actions]]
+
+The dashboard keeps four separate actions: stock reservation, Manufacture request, Purchase request, and Material Transfer request. The script uses native ERPNext actions and mapping, with no custom creation dialogs or custom stock-reservation movement logic. Existing dashboard conditions may enable or disable the buttons, but users review the resulting native document before saving. [[PT Timboel fulfillment script keeps four native actions]]
+
+The earlier full-rebuild plan is superseded by this smaller change. Known display inaccuracies still require caution and verification, but they no longer require replacing the dashboard before changing its actions. [[PT Timboel fulfillment tab requires a full rebuild]]
 
 ## Unresolved
 
@@ -155,3 +167,9 @@ Client UI helps planning. Server must prevent overplanning and race conditions. 
 - [[PT Timboel fulfillment quantity reconciliation remains unresolved]]
 - [[PT Timboel subcontracting fulfillment flow remains unresolved]]
 - [[PT Timboel Sales Order Fulfillment tab is the next ERPNext build]]
+- [[PT Timboel fulfillment tab requires a full rebuild]]
+- [[PT Timboel fulfillment dashboard uses native creation routes]]
+- [[PT Timboel fulfillment dashboard reuses native Sales Order actions]]
+- [[PT Timboel fulfillment actions appear only when applicable]]
+- [[PT Timboel fulfillment script keeps four native actions]]
+- [[PT Timboel C-4850F248-BST duplicate stock is in Produksi Tirto]]

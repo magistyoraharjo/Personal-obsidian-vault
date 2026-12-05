@@ -28,6 +28,32 @@ One accepted option is to move major materials from Raw Material to a pooled **P
 
 This pooled model could give total floor inventory but not exact per-job consumption. Finished output would consume estimated or measured quantities from Production Floor. Weekly count differences would reveal a pooled variance whose posting and accounting treatment still need design; they must not be presented as exact Sales Order material usage.
 
+## Cash Purchase Approval
+
+Purchasing currently asks Accounting to authorize proposed cash spending through a batched `Pengajuan Dana Belanja Cash` before purchases proceed. The batch may contain stock materials, general supplies, repairs, and freight from several suppliers. Each line carries an estimated amount, supplier, purpose or Sales Order context, optional Material Request reference, and approval result. Material Request is therefore supporting evidence for some lines, not the approval document for the whole batch. [[PT Timboel purchasing sends batched cash spending proposals to accounting]]
+
+Accounting decides each line independently as **Approved**, **Deferred**, or **Rejected**, so one batch may be partially approved. Only approved lines may proceed. This process authorizes a spending envelope before invoices exist; it does not itself post payment. [[PT Timboel accounting decides each cash spending proposal line]]
+
+The current direction does not use a custom batch DocType. For now, ERPNext's Purchase-type Material Request is sufficient as the purchase-request document. Requesters may come from any department, while Purchasing reviews and executes approved requests rather than necessarily originating them. List or report filters can reconstruct date-based batches for Accounting. General expenses currently marked `Umum - Tanpa Matreq` remain unresolved. [[PT Timboel cash spending proposals use per-line documents instead of batch documents]] [[PT Timboel Purchase Material Request is sufficient for current use]] [[PT Timboel purchase requesters are not necessarily Purchasing]]
+
+## Notifications
+
+PT Timboel plans to keep native ERPNext System Notifications for event handling, recipient targeting, and notification history. Because the standard bell is too easy to miss, one reusable Custom HTML Block will display each user's unread Notification Logs as a large action panel in the Home Workspace and other Workspaces. This is a web-only enhancement and does not require server access, but it remains visible only on Workspace pages. [[Idea to implement in erpnext after japan trip]] [[PT Timboel will surface unread System Notifications in every Workspace]]
+
+The action panel uses native open ToDos as its authoritative work queue rather than treating unread notifications as pending work. The current `Assignment ToDo` Workspace Custom HTML Block implementation is the approved final version: it shows each user only their open assignments, identifies the referenced document, previews the work required from the ToDo description, links to source documents, and lets staff manually mark work done. The first Assignment Rule now works: submitting a Manufacture Material Request creates a ToDo, with Round Robin choosing a user from a role-synchronized list. Automatic completion based on Production Plans or Work Orders is deferred. System Notifications remain secondary alerts. When role membership changes, existing documents may also be manually unassigned and reassigned; automatic migration of open ToDos is not required. [[PT Timboel ToDos are the authoritative work queue]] [[PT Timboel accepts manual reassignment when role membership changes]] [[PT Timboel Assignment Rules are not yet created]] [[PT Timboel will manually unassign Manufacture Material Requests]] [[PT Timboel Manufacture Material Request assignment works]] [[PT Timboel staff use Assignment ToDo as main work dashboard]] [[PT Timboel assignment dashboard shows task descriptions]] [[PT Timboel Assignment ToDo dashboard final version approved]]
+
+The first Assignment Rule should use these exact values:
+
+- **Name:** `Manufacture MR - Production Planning`
+- **Document Type:** `Material Request`
+- **Rule:** `Round Robin`
+- **Description:** `Create a Production Plan, then submit Work Orders for every requested item quantity in Manufacture Material Request {{ name }}.`
+- **Assign Condition:** `docstatus == 1 and material_request_type == "Manufacture" and status not in ("Stopped", "Cancelled")`
+- **Unassign Condition:** blank
+- **Close Condition:** blank
+
+No extra Material Request field or Work Order Server Script is needed for this first version. Staff must also manually remove stale assignments from stopped or cancelled requests. [[PT Timboel will manually unassign Manufacture Material Requests]]
+
 ## Bills Of Materials
 
 A BOM should record materials that cost at least 3% of HPP or that materially affect rework risk. Lower-value consumables and labor are consolidated as operational cost. [[Creating Items Bill of material]]
@@ -68,6 +94,7 @@ Molding codes follow a `3-8-3` structure: process prefix, ERPNext model code, an
 - The document route, yield model, and cost-allocation method for several distinct output Item codes remain unresolved. [[PT Timboel production can yield multiple distinct Item codes]]
 - Adopting pooled Production Floor stock remains optional. If adopted, weekly counts need an operating procedure and accounting treatment for pooled variance. [[PT Timboel can use pooled Production Floor stock with weekly counts]]
 - Task scheduling policy remains unsettled between assigning an Expected Start Date only to the next actionable task or to every task. [[Wednesday, 17-6-2026 09꞉47꞉50]]
+- How Purchase Material Requests connect to the existing batched Accounting approval remains unresolved. [[PT Timboel purchasing sends batched cash spending proposals to accounting]] [[PT Timboel Purchase Material Request is sufficient for current use]]
 
 ## Historical Context
 
